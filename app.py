@@ -39,15 +39,14 @@ SUSPICIOUS_APPS = [
     "cmd.exe"
     
     
-    
 ]
-
 HIGH_RISK_APPS = [
     "trojan.exe",
     "malware.exe",
     "ransomware.exe",
     "applicationframehost.exe",
-    "powershell.exe"
+    "calculatorapp.exe",
+    "windowscamera.exe"
 ]
 
 
